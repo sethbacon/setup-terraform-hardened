@@ -41,7 +41,7 @@ jobs:
   # scanning alerts. The shared definition sets advanced-security: false, so it
   # fails the build instead of filing a report nobody reads.
   workflow-security:
-    uses: 4cloudguru/shared-workflows/.github/workflows/workflow-security.yml@51b396a2f7035e9358ebbd942425cc31bb9b81c9 # v1.30.0
+    uses: 4cloudguru/shared-workflows/.github/workflows/workflow-security.yml@756444043b49a57979b0f21550847c4b8226b71c # v1.30.2
 
   workflow-hardening:
-    uses: 4cloudguru/shared-workflows/.github/workflows/workflow-hardening.yml@51b396a2f7035e9358ebbd942425cc31bb9b81c9 # v1.30.0
+    uses: 4cloudguru/shared-workflows/.github/workflows/workflow-hardening.yml@756444043b49a57979b0f21550847c4b8226b71c # v1.30.2
